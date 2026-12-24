@@ -5,6 +5,13 @@ All notable changes to shared-auth-lib will be documented in this file.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 This project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.88.0] - 2026-12-25
+
+Pins tr-shared-lib v0.116.0 (floor `>=0.116.0`): Celery results off by default. No change to this library's own code.
+
+**Consumer action:** bump both pins together (tr-shared-lib v0.116.0, shared-auth-lib v0.88.0) in the service's
+relock commit; pass `result_backend` to `create_celery_app` only if the service reads task results by id.
+
 ## [0.87.0] - 2026-11-04
 
 Pins tr-shared-lib v0.115.0 (floor `>=0.115.0`). Env-only config and hermetic tests (plan
